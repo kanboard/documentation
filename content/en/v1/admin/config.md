@@ -239,4 +239,7 @@ define('EXTERNAL_LINK_ALLOW_PRIVATE_NETWORKS', false);
 
 // Allow private network access for webhook notifications
 define('WEBHOOK_ALLOW_PRIVATE_NETWORKS', false);
+
+// HTTP client backend: 'curl' or 'socket' ('curl' falls back to 'socket' when the cURL extension is missing)
+define('HTTP_CLIENT_BACKEND', 'curl');
 ```
