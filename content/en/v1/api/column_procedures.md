@@ -160,6 +160,7 @@ updateColumn
     - **title** (string, required)
     - **task_limit** (integer, optional)
     - **description** (string, optional)
+- Omitted optional parameters keep their current value. The dashboard visibility of the column is not changed. Before Kanboard 1.2.60, omitting them reset the task limit and the description.
 - Result on success: **true**
 - Result on failure: **false**
 
