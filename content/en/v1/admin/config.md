@@ -242,4 +242,7 @@ define('WEBHOOK_ALLOW_PRIVATE_NETWORKS', false);
 
 // HTTP client backend: 'curl' or 'socket' ('curl' falls back to 'socket' when the cURL extension is missing)
 define('HTTP_CLIENT_BACKEND', 'curl');
+
+// SameSite attribute of the session and remember-me cookies: Lax, Strict or None (None requires HTTPS)
+define('SESSION_COOKIE_SAMESITE', 'Lax');
 ```
