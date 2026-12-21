@@ -69,7 +69,7 @@ Currently, this script only checks database connectivity.
 ### Basic Usage
 
 ```bash
-docker run -d --name kanboard -p 80:80 -t kanboard/kanboard:v1.2.45
+docker run -d --name kanboard -p 80:80 -t kanboard/kanboard:v1.2.60
 ```
 
 ### Enabling Plugins
